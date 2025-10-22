@@ -1,0 +1,40 @@
+{
+  "name": "chase-learning-backend",
+  "version": "1.0.0",
+  "description": "Chase英语学习平台后端服务",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "init-db": "node scripts/initDatabase.js",
+    "init-db-simple": "node scripts/initDatabase-no-create-db.js",
+    "insert-users": "node scripts/insertTestUsers.js",
+    "insert-heroes": "node scripts/insertHeroes.js"
+  },
+  "keywords": [
+    "english",
+    "learning",
+    "game"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.6.5",
+    "nodemailer": "^6.10.1",
+    "svg-captcha": "^1.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
+
+
+
